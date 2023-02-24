@@ -41,9 +41,9 @@ The workflow that we'd like to use with this project will ultimately look someth
 
 ## Milestones
 
-v0.0.* - This set of versions will be getting CI/CD systems working and producing a rudimentary runnable product. Likely with checked in assets.
-v0.1.* - This will be the first set of fully generative build.  It will only have 1 API call to the Blockade Skybox API.  Likely we will branch this as the "skybox" branch.
-v0.2.* - This will be the first set of builds using an orchestrator.  ChatGPT will be the likely first orchestrator and the ChatGPT preamble for generating the Blockade Skybox API will be the first step in the generative seed process.
-v0.3.* - First working executable with some kind of simple game mechanic.  Should have a start, a task, and a completion
+* v0.0.x - This set of versions will be getting CI/CD systems working and producing a rudimentary runnable product. Likely with checked in assets.
+* v0.1.x - This will be the first set of fully generative build.  It will only have 1 API call to the Blockade Skybox API.  Likely we will branch this as the "skybox" branch.
+* v0.2.x - This will be the first set of builds using an orchestrator.  ChatGPT will be the likely first orchestrator and the ChatGPT preamble for generating the Blockade Skybox API will be the first step in the generative seed process.
+* v0.3.x - First working executable with some kind of simple game mechanic.  Should have a start, a task, and a completion
 
 
