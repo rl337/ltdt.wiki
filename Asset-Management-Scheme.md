@@ -1,3 +1,5 @@
+Asset management in this game will be done in a directory structure whose individual files' content and full path are dictated by conventions.
+
 # Why use Conventions?
 
 In order to help manage the massive number of assets that will be generated through the text-to-game process, some definitions and conventions need to be adopted.  Conventions allow us to, based on, for example, the name of an asset, understand automatically where it is stored and some information about how to process/use it.  Without convention, each of these things would have to be explicitly checked or coded resulting in unnecessary time and complexity. 
