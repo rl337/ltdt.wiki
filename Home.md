@@ -9,6 +9,8 @@ Some of the information found in this wiki will also be found in the README.md i
 ## APIs and Roles
 As the state of various generative AI matures, different generative AI offerings will contribute to this project in different roles.  Ideally these roles will enumerable, for example an "orchestrator" may make high level decisions about what kind of game and produce prompts that then get farmed out to other roles.  Assets such as Blockade's skybox API might fall under an "environmental" role. The interaction between roles should, over time, stabilize allowing the possibility that roles can be swapped out.
 
+Part of the ability to swap out Roles will be the define the role in terms of functionality and be able to swap out the underlying API calls.  To do that there needs to be a convention that's followed for [[API Abstraction]]. 
+
 ### List of Roles
 * [[Orchestrator]]
 * Interface 
